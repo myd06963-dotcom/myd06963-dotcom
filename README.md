@@ -1,120 +1,97 @@
-# 🔵🔴 MYD06963 | MECHATRONICS ENGINEER
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:003B8E,100:9B111E&text=MECHATRONICS%20ENGINEER&fontColor=FFFFFF&fontSize=35&fontAlignY=45&desc=ROBOTICS%20%7C%20AUTOMATION%20%7C%20EMBEDDED%20SYSTEMS&descAlignY=65&descSize=14&animation=fadeIn" width="100%"/>
+<!-- CYBERPUNK ENGINEERING HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,35:071B50,70:7B1026,100:050816&text=MOHAMED%20HAITHAM&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=MECHATRONICS%20%7C%20ROBOTICS%20%7C%20AUTOMATION&descAlignY=63&descSize=16&animation=twinkling" width="100%" alt="Mohamed Haitham cyberpunk engineering banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=1677FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile;Mechatronics+%26+Automation;Robotics+%7C+Embedded+Systems;Engineering+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2800&pause=900&color=1677FF&center=true&vCenter=true&width=720&lines=ENGINEERING+THE+FUTURE;HARDWARE+MEETS+INTELLIGENCE;DESIGN.+BUILD.+AUTOMATE.;WELCOME+TO+MY+TECH+UNIVERSE" alt="Animated engineering tagline"/>
+
+<p>
+  <img src="https://img.shields.io/badge/MECHATRONICS-ENGINEERING-1677FF?style=for-the-badge&logo=gear&logoColor=white" alt="Mechatronics Engineering"/>
+  <img src="https://img.shields.io/badge/ROBOTICS-RED%20ZONE-FF3344?style=for-the-badge&logo=robot&logoColor=white" alt="Robotics"/>
+  <img src="https://img.shields.io/badge/AUTOMATION-ONLINE-111827?style=for-the-badge&logo=probot&logoColor=1677FF" alt="Automation"/>
+</p>
 
 </div>
 
 ---
 
-## ⚙️ ABOUT ME
+## `> WHO_AM_I`
 
-```yaml
-Name: MYD06963
-Field: Mechatronics Engineering
-Interests:
-  - Robotics & Automation
-  - Embedded Systems
-  - Industrial Control Systems
-  - PLC Programming
-  - CNC & Manufacturing
-  - Mechanical Design
-  - Artificial Intelligence
-
-Mission: Turning Engineering Ideas Into Reality
+```text
+NAME       : Mohamed Haitham
+FIELD      : Mechatronics Engineering
+FOCUS      : Robotics | Automation | Embedded Systems
+MINDSET    : Learn • Design • Build • Improve
+STATUS     : Turning ideas into real engineering projects...
 ```
 
-- 🔵 Mechatronics Engineering Student
-- 🔴 Passionate about Robotics, Automation & Embedded Systems
-- ⚙️ Building practical engineering projects
-- 💻 Exploring hardware, software & intelligent control
-- 🚀 Always learning, designing and creating
+> I’m a Mechatronics Engineering student interested in connecting mechanical design, electronics, programming, and control systems to build practical engineering solutions.
 
----
-
-## 🛠️ TECH STACK
+## `> TECH_SYSTEMS`
 
 <div align="center">
 
-### 💻 Programming & Embedded Systems
+### SOFTWARE & EMBEDDED
+<img src="https://skillicons.dev/icons?i=cpp,python,arduino,matlab,git,github,vscode&theme=dark" alt="Programming and development skills"/>
 
-<img src="https://skillicons.dev/icons?i=cpp,arduino,python,matlab,git,github&theme=dark" />
-
-### ⚙️ Engineering & Design
-
-<img src="https://skillicons.dev/icons?i=autocad,solidworks,linux,vscode&theme=dark" />
+### DESIGN & ENGINEERING
+<img src="https://skillicons.dev/icons?i=autocad,solidworks,linux&theme=dark" alt="Engineering design tools"/>
 
 </div>
 
-### 🔧 Engineering Skills
+<p align="center">
+  <img src="https://img.shields.io/badge/PLC-Industrial%20Control-1677FF?style=flat-square&logo=siemens&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CNC-Manufacturing-FF3344?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Arduino-Embedded%20Projects-1677FF?style=flat-square&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CAD-3D%20Modeling-FF3344?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Robotics-Motion%20%26%20Control-1677FF?style=flat-square"/>
+</p>
 
-![PLC](https://img.shields.io/badge/PLC-Industrial%20Automation-0057B8?style=for-the-badge&logo=siemens&logoColor=white)
-![CNC](https://img.shields.io/badge/CNC-Manufacturing-B31B1B?style=for-the-badge)
-![Robotics](https://img.shields.io/badge/Robotics-Control%20Systems-0057B8?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Embedded-Arduino-B31B1B?style=for-the-badge&logo=arduino&logoColor=white)
-![CAD](https://img.shields.io/badge/CAD-3D%20Design-0057B8?style=for-the-badge)
-
----
-
-## 📊 GITHUB ANALYTICS
+## `> GITHUB_TELEMETRY`
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=myd06963-dotcom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1677FF&icon_color=FF3344&text_color=FFFFFF&rank_icon=github"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=myd06963-dotcom&show_icons=true&hide_border=true&bg_color=050816&title_color=1677FF&icon_color=FF3344&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myd06963-dotcom&layout=compact&hide_border=true&bg_color=050816&title_color=1677FF&text_color=E6EDF3" alt="Most used programming languages"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myd06963-dotcom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1677FF&text_color=FFFFFF"/>
-
-<img src="https://streak-stats.demolab.com?user=myd06963-dotcom&theme=tokyonight&hide_border=true&background=0D1117&ring=1677FF&fire=FF3344&currStreakLabel=1677FF" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=myd06963-dotcom&hide_border=true&background=050816&ring=1677FF&fire=FF3344&currStreakLabel=1677FF&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF" width="95%" alt="GitHub contribution streak"/>
 
 </div>
 
----
-
-## 🚀 FEATURED PROJECTS
+## `> PROJECT_DATABASE`
 
 <div align="center">
 
-<a href="https://github.com/myd06963-dotcom">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-0057B8?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/myd06963-dotcom?tab=repositories">
+  <img src="https://img.shields.io/badge/OPEN_PROJECT_DATABASE-Explore%20Repositories-1677FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
 </a>
 
 </div>
 
-> Engineering projects, embedded systems, automation solutions and practical implementations will be showcased here.
+<!-- Add pinned project cards here when your public repositories are ready. -->
 
----
-
-## 🐍 CONTRIBUTION SNAKE
+## `> CONTRIBUTION_SNAKE`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/myd06963-dotcom/myd06963-dotcom/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/myd06963-dotcom/myd06963-dotcom/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 
 </div>
 
----
-
-## 🤝 CONNECT WITH ME
+## `> ESTABLISH_CONNECTION`
 
 <div align="center">
 
 <a href="https://github.com/myd06963-dotcom">
-<img src="https://img.shields.io/badge/GitHub-Profile-1677FF?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-ACCESS%20PROFILE-1677FF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:071B50,50:7B1026,100:050816" width="100%" alt="Blue and red cyberpunk footer"/>
 
-<div align="center">
+**BLUEPRINT YOUR IDEAS. BUILD THE FUTURE.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003B8E,100:9B111E&height=100&section=footer"/>
-
-### 🔵 THINK. DESIGN. BUILD. 🔴
-
-<sub>Turning Ideas Into Engineering Reality ⚙️</sub>
+<sub>Mohamed Haitham • Mechatronics Engineering</sub>
 
 </div>
